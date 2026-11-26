@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natnael Dereje | Lead Cybersecurity Analyst</title>
+<meta name="description" content="Cybersecurity analyst in Addis Ababa focused on SOC operations, detection engineering and AI-powered incident response with Wazuh, TheHive, Splunk and n8n.">
+<meta property="og:title" content="Natnael Dereje | Lead Cybersecurity Analyst">
+<meta property="og:description" content="SOC operations, detection engineering and agentic incident response. Based in Addis Ababa.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0c1220">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230c1220'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23f2b84b' font-family='sans-serif' font-weight='700'>ND</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c1220;--panel:#121a2d;--line:#223049;--text:#e7ecf5;--mute:#93a0b8;--acc:#f2b84b;--acc2:#5ad1c0;
+--head:'Bricolage Grotesque','Inter',system-ui,sans-serif;--body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--r:14px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--acc);color:#111;padding:8px 12px;border-radius:8px;z-index:20}
+header{position:sticky;top:0;z-index:10;background:rgba(12,18,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font:700 18px var(--head)}
+nav{display:flex;gap:22px;font-size:14px;color:var(--mute)}
+nav a:hover{color:var(--text)}
+.btn{display:inline-block;border:1px solid var(--line);padding:9px 18px;border-radius:999px;font-size:14px;font-weight:500;transition:.2s}
+.btn:hover{border-color:var(--acc)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#14110a}
+.btn.pri:hover{background:#ffcb6a}
+h1,h2,h3{font-family:var(--head);line-height:1.15;letter-spacing:-.02em}
+section{padding:84px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}
+.lead{color:var(--mute);max-width:62ch;margin-bottom:36px}
+.hero{padding:72px 0 88px;border:0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.role{color:var(--acc);font-weight:600;margin:10px 0 18px}
+h1{font-size:clamp(42px,7vw,72px)}
+.hero p{color:var(--mute);max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 24px}
+.soc{display:flex;gap:18px;font-size:14px;color:var(--mute)}.soc a:hover{color:var(--acc)}
+.flow{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:10px}
+.flow .row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.node{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.35;background:#0f1729}
+.node b{display:block;font-size:13px;color:var(--text)}
+.node span{color:var(--mute)}
+.node.hot{border-color:var(--acc)}.node.hot b{color:var(--acc)}
+.node.ok{border-color:var(--acc2)}.node.ok b{color:var(--acc2)}
+.bus{text-align:center;font-size:12.5px;color:var(--mute);border:1px dashed var(--line);border-radius:10px;padding:8px}
+.bus b{color:var(--acc2)}
+.about{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:start}
+.photo{width:220px;height:220px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;font:700 64px var(--head);color:var(--acc);overflow:hidden;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about p{color:var(--mute);margin-bottom:14px;max-width:64ch}
+dl{display:grid;grid-template-columns:110px 1fr;gap:6px 16px;margin-top:22px;font-size:14.5px}
+dt{color:var(--mute)}
+.tl{list-style:none;padding:0;border-left:1px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 38px 28px}
+.tl li::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.when{font-size:13.5px;color:var(--mute)}
+.tl h3{font-size:20px;margin:2px 0}
+.org{color:var(--acc);font-weight:500;font-size:15px}
+.tl p{color:var(--mute);margin:8px 0;max-width:70ch}
+.tl ul{margin:8px 0 0 18px;color:var(--mute);max-width:70ch}.tl ul li{padding:0 0 6px;border:0}.tl ul li::before{display:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;list-style:none;padding:0}
+.tags li{font-size:12.5px;border:1px solid var(--line);background:var(--panel);padding:3px 11px;border-radius:999px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat{border-top:2px solid var(--acc);padding-top:14px}
+.stat strong{display:block;font:700 44px var(--head);letter-spacing:-.03em}
+.stat span{color:var(--mute);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
+.card small{color:var(--acc2);font-size:13px;font-weight:500}
+.card h3{font-size:21px;margin:6px 0 8px}
+.card p{color:var(--mute);font-size:15px;flex:1}
+.card.big{grid-column:1/-1;border-color:var(--acc)}
+.card .tags{margin-top:16px}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px}
+.stack h3{font-size:17px;margin-bottom:10px;color:var(--acc)}
+.stack ul{list-style:none;padding:0;color:var(--mute);font-size:15px}.stack li{padding:2px 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{display:grid;gap:12px}
+input,textarea{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:12px 14px;font:inherit}
+textarea{min-height:130px;resize:vertical}
+button.btn{cursor:pointer;font-family:inherit;justify-self:start}
+.mail{display:inline-block;font:700 22px var(--head);color:var(--acc);margin:6px 0 18px;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:860px){nav{display:none}.hero .wrap,.about,.contact{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.photo{width:160px;height:160px;font-size:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#about">Skip to content</a>
+<header><div class="wrap">
+  <a class="logo" href="#top">Natnael Dereje</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="Natnael_Dereje_CV.pdf" download>Download CV</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Natnael Dereje</h1>
+    <div class="role">Lead Cybersecurity Analyst</div>
+    <p>I build and run security operations: detection engineering, incident response and automation on open-source stacks like Wazuh, TheHive and Splunk. Right now I'm building an agentic SOC where AI agents triage, enrich and correlate alerts before an analyst has to look.</p>
+    <div class="cta"><a class="btn pri" href="#contact">Get in touch</a><a class="btn" href="Natnael_Dereje_CV.pdf" download>Download CV</a></div>
+    <div class="soc">
+      <a href="https://github.com/Naty877" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/natnael-dereje-166b051a4/" rel="noopener">LinkedIn</a>
+      <a href="mailto:natnaelaait@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="flow" role="img" aria-label="Diagram of an agentic SOC pipeline: telemetry flows through Kafka to AI agents, then to TheHive cases">
+    <div class="row">
+      <div class="node"><b>Wazuh</b><span>Host alerts</span></div>
+      <div class="node"><b>Suricata</b><span>Network IDS</span></div>
+      <div class="node"><b>Sysmon</b><span>Endpoint events</span></div>
+    </div>
+    <div class="bus"><b>Kafka</b> central event bus</div>
+    <div class="row">
+      <div class="node hot"><b>Triage agent</b><span>Filters noise</span></div>
+      <div class="node hot"><b>Enrichment agent</b><span>MISP, VirusTotal, Ollama</span></div>
+      <div class="node hot"><b>Correlation agent</b><span>ATT&amp;CK attack chains</span></div>
+    </div>
+    <div class="row">
+      <div class="node ok"><b>TheHive</b><span>Cases</span></div>
+      <div class="node ok"><b>Cortex</b><span>Analyzers</span></div>
+      <div class="node ok"><b>Splunk</b><span>Analytics</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div class="photo" aria-label="Portrait of Natnael Dereje">ND<img src="photo.jpg" alt="Portrait of Natnael Dereje" onerror="this.remove()"></div>
+  <div>
+    <h2>Security operations that run themselves, with analysts in charge</h2>
+    <p>I'm a cybersecurity analyst and Electrical and Computer Engineering graduate. I design and operate monitoring and response environments covering SIEM, EDR, SOAR, threat intelligence and case management.</p>
+    <p>I lead the cybersecurity section at RedCloud ICT Solutions and work as a Security Engineer at Convex Technologies, securing cloud workloads on Oracle Cloud Infrastructure behind Cloudflare. I'm also the founder of MANADE Security Solutions.</p>
+    <p>My thesis built an AI-based network intrusion detection and prevention system, and that interest now drives my work on AI-powered SOC tooling. I'm also growing my red team and adversary emulation skills.</p>
+    <dl>
+      <dt>Based in</dt><dd>Addis Ababa, Ethiopia</dd>
+      <dt>Currently</dt><dd>Cybersecurity Section Head, RedCloud ICT Solutions</dd>
+      <dt>Education</dt><dd>MBA and Information Systems, Addis Ababa University (2025 to now)<br>BSc Electrical and Computer Engineering, Addis Ababa University (2022)</dd>
+      <dt>Languages</dt><dd>Amharic (native), English (C1 to C2)</dd>
+    </dl>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">From network engineering to leading a cybersecurity section, with a stint building SOC tooling for an Estonian team.</p>
+  <ol class="tl">
+    <li><div class="when">Oct 2025 to present · Addis Ababa, Ethiopia</div><h3>Security Engineer</h3><div class="org">Convex Technologies</div>
+      <ul><li>Secure cloud environments on Oracle Cloud Infrastructure with Cloudflare WAF and DDoS protection.</li><li>Deploy and tune Wazuh for SIEM, threat detection and incident response.</li><li>Investigate alerts and work with infrastructure teams to remediate risk.</li></ul>
+      <ul class="tags"><li>OCI</li><li>Cloudflare</li><li>Wazuh</li></ul></li>
+    <li><div class="when">Jan 2025 to present · Addis Ababa, Ethiopia</div><h3>Cyber Security Section Head</h3><div class="org">RedCloud ICT Solutions</div>
+      <p>Lead the cybersecurity team across strategy, security operations, risk and compliance, and incident response.</p>
+      <ul class="tags"><li>Team leadership</li><li>SOC oversight</li><li>Risk and compliance</li><li>Incident response</li></ul></li>
+    <li><div class="when">Oct to Dec 2024 · Estonia (remote)</div><h3>SOC Developer</h3><div class="org">Unicis.Tech</div>
+      <ul><li>Built case management and incident handling with TheHive and Cortex.</li><li>Automated response with Shuffle SOAR and shared threat intelligence through MISP.</li><li>Delivered Grafana dashboards and a Dockerized stack behind an Nginx reverse proxy with SSL.</li></ul>
+      <ul class="tags"><li>TheHive</li><li>Cortex</li><li>Shuffle</li><li>MISP</li><li>Grafana</li><li>Docker</li></ul></li>
+    <li><div class="when">May to Dec 2024 · Addis Ababa, Ethiopia</div><h3>Cyber Analyst</h3><div class="org">RedCloud ICT Solutions</div>
+      <ul><li>Set up a red team test environment and ran web application penetration tests on e-commerce and ERP sites.</li><li>Wrote the cybersecurity strategy and one-year plans, and oversaw disaster recovery data center work.</li><li>Built an open-source SOC lab covering SIEM, EDR, firewall, case management and third-party analyzers.</li></ul>
+      <ul class="tags"><li>Penetration testing</li><li>Red team</li><li>SOC lab</li></ul></li>
+    <li><div class="when">Jul 2023 to May 2024 · Addis Ababa, Ethiopia</div><h3>Assistant Cyber Analyst</h3><div class="org">RedCloud ICT Solutions</div>
+      <p>Ran security risk assessments, network traffic analysis, vulnerability impact analysis, adversary emulation and malware analysis, and implemented SIEM tooling for real-time detection.</p></li>
+    <li><div class="when">May to Jul 2023 · Addis Ababa, Ethiopia</div><h3>Network Engineer</h3><div class="org">RedCloud ICT Solutions</div>
+      <p>Installed and maintained Huawei NGFW, deployed Zabbix for data center monitoring, and handled security policies, log analytics and vulnerability management.</p></li>
+    <li><div class="when">Jun to Sep 2021 · Addis Ababa, Ethiopia</div><h3>Network and System Administrator Intern</h3><div class="org">Oromia Construction Corporation</div>
+      <p>Supported corporate networks and servers, managed accounts and permissions, and ran backups and disaster recovery.</p></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Results I can point to</h2>
+  <p class="lead">Numbers from lab and project work in my CV.</p>
+  <div class="stats">
+    <div class="stat"><strong>60+</strong><span>real-world attack scenarios simulated and detected in my Zeek, Suricata and ELK blue team lab.</span></div>
+    <div class="stat"><strong>8</strong><span>ransomware groups emulated, including Conti, LockBit and BlackCat, to test detection and response.</span></div>
+    <div class="stat"><strong>9</strong><span>SOC, EDR and detection projects built end to end, from lab to automated response.</span></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Selected projects</h2>
+  <p class="lead">Open-source security stacks and automation I designed and built. Open one to see what I contributed.</p>
+  <div class="cards">
+    <article class="card big"><small>Agentic SOC · 2026 to now</small><h3>MANADE Agentic SOC</h3>
+      <p>An event-driven platform that automates cyber defense with AI agents. Kafka carries telemetry from Wazuh, Suricata and Sysmon. An n8n agent layer triages alerts, enriches indicators with MISP, VirusTotal, AbuseIPDB and an Ollama-hosted LLM, and a planned correlation agent will detect attack chains in sliding windows mapped to MITRE ATT&amp;CK. Confidence-scored incidents escalate into TheHive and Cortex with minimal human intervention.</p>
+      <ul class="tags"><li>Kafka</li><li>n8n</li><li>Ollama</li><li>Wazuh</li><li>Suricata</li><li>Splunk</li><li>MISP</li><li>TheHive</li><li>Cortex</li></ul></article>
+    <article class="card"><small>Blue team lab · 2025</small><h3>Adversary Detection Lab</h3>
+      <p>Simulated more than 60 attacks, from ransomware and RAT/C2 to SMB lateral movement and credential abuse. Tuned Suricata signatures, built ELK investigation dashboards and wrote containment playbooks.</p>
+      <ul class="tags"><li>Zeek</li><li>Suricata</li><li>ELK</li></ul></article>
+    <article class="card"><small>SOC automation · 2024 to 2025</small><h3>Automated Detection and Response Stack</h3>
+      <p>A modular open-source SOC. Shuffle workflows respond to RDP and SSH brute force, unauthorized access, UAC bypass and file integrity anomalies, with Telegram alerts for analysts.</p>
+      <ul class="tags"><li>Wazuh</li><li>Shuffle</li><li>TheHive</li><li>Cortex</li></ul></article>
+    <article class="card"><small>SOAR · 2025</small><h3>Malware Detection Workflow in n8n</h3>
+      <p>End-to-end workflows that collect alerts from several sources, enrich them with threat intelligence and trigger triage, notification and remediation steps.</p>
+      <ul class="tags"><li>n8n</li><li>IOC enrichment</li><li>SOAR</li></ul></article>
+    <article class="card"><small>Adversary emulation · 2024</small><h3>Ransomware Attack Simulation</h3>
+      <p>Reproduced the tactics of Conti, Pysa, Clop, Hive, Ragnar Locker, LockBit, BlackByte and BlackCat to strengthen detection, hunting and response.</p>
+      <ul class="tags"><li>MITRE ATT&amp;CK</li><li>Threat hunting</li></ul></article>
+    <article class="card"><small>Endpoint security · 2024</small><h3>Comprehensive EDR Solution</h3>
+      <p>Combined Wazuh, Zabbix, VirusTotal, AbuseIPDB, CDB lists and YARA rules into one malware detection and endpoint monitoring platform.</p>
+      <ul class="tags"><li>Wazuh</li><li>YARA</li><li>Grafana</li></ul></article>
+    <article class="card"><small>Monitoring · 2025</small><h3>SQL Server Monitoring Dashboard</h3>
+      <p>Real-time Zabbix and Grafana dashboards for query performance, connections, resource use, replication, backups and datafile growth.</p>
+      <ul class="tags"><li>Zabbix</li><li>Grafana</li></ul></article>
+  </div>
+</div></section>
+
+<section id="stack"><div class="wrap">
+  <h2>Stack</h2>
+  <p class="lead">The tools I use daily. The list isn't a boundary, and I pick up new platforms quickly.</p>
+  <div class="stack">
+    <div><h3>Detection and SIEM</h3><ul><li>Wazuh</li><li>Splunk</li><li>ELK</li><li>Graylog</li><li>Suricata</li><li>Snort</li><li>Zeek</li></ul></div>
+    <div><h3>Response and automation</h3><ul><li>TheHive and Cortex</li><li>Shuffle</li><li>n8n</li><li>MISP</li><li>Zammad</li><li>Kafka</li></ul></div>
+    <div><h3>Offensive and assessment</h3><ul><li>Burp Suite</li><li>Metasploit</li><li>Empire and Havoc</li><li>Nessus and OpenVAS</li><li>Nmap and Nikto</li></ul></div>
+    <div><h3>Cloud and endpoint</h3><ul><li>Oracle Cloud Infrastructure</li><li>Cloudflare</li><li>CrowdStrike</li><li>Sandfly Linux security</li><li>Docker</li></ul></div>
+    <div><h3>Monitoring and forensics</h3><ul><li>Zabbix</li><li>Grafana</li><li>PRTG and Nagios</li><li>Autopsy and FTK</li></ul></div>
+    <div><h3>Frameworks and scripting</h3><ul><li>MITRE ATT&amp;CK</li><li>NIST</li><li>ISO 27001</li><li>CIS Controls</li><li>Python and Bash</li></ul></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2>Have a role or project in mind?</h2>
+    <p class="lead">I'm interested in SOC engineering, detection and response, and AI-driven security automation. Send a message and I'll reply by email.</p>
+    <a class="mail" href="mailto:natnaelaait@gmail.com">natnaelaait@gmail.com</a>
+    <div class="soc"><a href="https://www.linkedin.com/in/natnael-dereje-166b051a4/" rel="noopener">LinkedIn</a><a href="https://github.com/Naty877" rel="noopener">GitHub</a></div>
+  </div>
+  <form id="f" aria-label="Contact form">
+    <input name="n" placeholder="Your name" aria-label="Your name" required>
+    <input name="e" type="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea name="m" placeholder="Message" aria-label="Message" required></textarea>
+    <button class="btn pri" type="submit">Send message</button>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Natnael Dereje.</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var d=new FormData(this);
+  var body=d.get('m')+'\n\nFrom: '+d.get('n')+' ('+d.get('e')+')';
+  location.href='mailto:natnaelaait@gmail.com?subject='+encodeURIComponent('Portfolio message from '+d.get('n'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
